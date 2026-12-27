@@ -1,0 +1,23 @@
+# Goes into the WEBSITE's repository as .github/workflows/after-release.yml
+# Once a deploy has gone live, it asks the pictures repository for a set.
+name: Keep the pages after a release
+on:
+  deployment_status: # Railway, Vercel, Netlify, Render and GitHub's own deploys report here
+permissions: {}
+jobs:
+  ask:
+    if: github.event.deployment_status.state == 'success' && !contains(github.event.deployment.environment, 'review') && !contains(github.event.deployment.environment, 'pr-')
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ secrets.PICTURES_TOKEN }}
+          PICTURES_REPO: ${{ vars.PICTURES_REPO }}
+          SHA: ${{ github.event.deployment.sha }}
+        run: |
+          sleep 20
+          for i in 1 2 3 4; do
+            gh api -X POST "repos/$PICTURES_REPO/actions/workflows/keep.yml/dispatches" \
+              -f ref=main -f 'inputs[kind]=release' -f "inputs[label]=${SHA:0:7}" && exit 0
+            sleep $((i * 20))
+          done
+          exit 1

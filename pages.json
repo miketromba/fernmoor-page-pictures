@@ -1,0 +1,12 @@
+{
+  "site": "https://planted-production-9aa5026c.up.railway.app",
+  "dailyAtUTC": "14:00",
+  "pages": [
+    { "name": "home",    "path": "/",        "titleMustSay": "Fernmoor Rota" },
+    { "name": "pricing", "path": "/pricing", "titleMustSay": "Prices" },
+    { "name": "terms",   "path": "/terms",   "titleMustSay": "Terms" },
+    { "name": "refunds", "path": "/refunds", "titleMustSay": "Refunds" },
+    { "name": "status",  "path": "/status",  "titleMustSay": "Status" },
+    { "name": "help",    "path": "/help",    "titleMustSay": "Help" }
+  ]
+}

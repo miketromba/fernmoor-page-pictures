@@ -1,0 +1,18 @@
+services:
+  watch:
+    image: alpine:3.22
+    container_name: pages-watch
+    restart: unless-stopped
+    init: true
+    env_file: settings.env
+    environment:
+      TZ: UTC
+    volumes:
+      - ./watch.sh:/watch.sh:ro
+      - ./crontab:/crontab:ro
+      - ./copy:/copy
+    command: ["sh", "-c", "cp /crontab /etc/crontabs/root && exec crond -f -l 8"]
+    mem_limit: 256m
+    logging:
+      driver: json-file
+      options: { max-size: 1m, max-file: "2" }

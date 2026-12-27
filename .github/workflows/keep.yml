@@ -1,0 +1,94 @@
+name: Keep the pages
+
+on:
+  schedule: # UTC. GitHub often starts these late, so the first is early and waits for 14:00.
+    - cron: '41 13 * * *'
+    - cron: '23 14 * * *' # these three do nothing when the day is already kept
+    - cron: '11 15 * * *'
+    - cron: '37 17 * * *'
+  workflow_dispatch: # the button, and what a release calls
+    inputs:
+      kind:
+        description: Why
+        type: choice
+        options: [release, daily]
+        default: release
+      label:
+        description: Name of the release (it shows on the pictures)
+        type: string
+        default: ''
+
+permissions:
+  contents: write
+  issues: write
+
+env:
+  IMAGE: mcr.microsoft.com/playwright:v1.66.1-noble # same number as playwright-core in package.json
+  KIND: ${{ inputs.kind || 'daily' }}
+  LABEL: ${{ inputs.label }}
+  RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+  BRANCH: ${{ github.ref_name }}
+
+jobs:
+  keep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80 # up to 19 waiting for 14:00, then up to 31 when the whole site hangs
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Get the browser
+        run: for i in 1 2 3 4; do docker pull -q "$IMAGE" && exit 0; sleep $((i * 15)); done; exit 1
+
+      - name: Take the pictures
+        run: |
+          docker run --rm --init --ipc=host --user "$(id -u):$(id -g)" -e HOME=/tmp \
+            -e KIND -e LABEL -e RUN_URL -v "$PWD:/work" -w /work "$IMAGE" \
+            sh -c '{ npm ci --no-audit --no-fund || { sleep 20; npm ci --no-audit --no-fund; }; } && node tools/keep.mjs'
+
+      - name: Save them here
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          bash tools/save.sh
+
+      - name: Is every page good?
+        run: |
+          if [ -f new/problems.txt ]; then cat new/problems.txt; exit 1; fi
+
+      - name: Hold on to pictures that could not be saved
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: pictures-${{ github.run_id }}-${{ github.run_attempt }}
+          path: new/
+          if-no-files-found: ignore
+
+      - name: Tell the owner
+        if: failure() || cancelled()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          {
+            echo "@$OWNER, the $KIND run of $(date -u '+%Y-%m-%d %H:%M') UTC had a problem."
+            echo
+            if [ -f new/problems.txt ]; then sed 's/^/    /' new/problems.txt; else echo "The run stopped before it was done."; fi
+            echo
+            echo "The run: $RUN_URL. What to do is in HOW.md, part 4."
+          } > /tmp/body.md
+          n=$(gh issue list --state open --search 'in:title "Pictures of our pages"' --json number --jq '.[0].number // empty' || true)
+          if [ -n "$n" ]; then gh issue comment "$n" --body-file /tmp/body.md
+          else gh issue create --title "Pictures of our pages: something went wrong" --body-file /tmp/body.md; fi
+
+      - name: Close the notice when a day is good again
+        if: success() && env.KIND == 'daily'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          today=$(date -u +%F)
+          grep -q "\"lastCompleteDay\":\"$today\"" latest.json || exit 0
+          for n in $(gh issue list --state open --search 'in:title "Pictures of our pages"' --json number --jq '.[].number'); do
+            gh issue close "$n" --comment "All pages of $today are kept: $RUN_URL"
+          done

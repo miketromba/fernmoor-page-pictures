@@ -1,0 +1,5 @@
+# UTC. The pictures are due at 14:00.
+45 15 * * * sh /watch.sh day  >/proc/1/fd/1 2>&1
+30 19 * * * sh /watch.sh late >/proc/1/fd/1 2>&1
+50 19 * * * sh /watch.sh copy >/proc/1/fd/1 2>&1
+0 9 * * 1 sh /watch.sh week >/proc/1/fd/1 2>&1

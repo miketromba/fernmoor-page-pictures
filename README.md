@@ -3,9 +3,11 @@
 Pictures of 6 pages of <https://planted-production-9aa5026c.up.railway.app>: every day at 14:00 UTC, and after each release.
 
 - **A day:** open its month, then press the page's cell in that day's row. [All that ever changed](CHANGES.md) is on one page.
-- **Months:** none yet
+- **Months:** [2026-12](kept/2026-12)
 - **How it works, and what to do when it doesn't:** [HOW.md](HOW.md)
 
 ## The last 14 sets
 
-Nothing is kept yet.
+| Day and time (UTC) | Why | home | pricing | terms | refunds | status | help |
+|---|---|---|---|---|---|---|---|
+| [2026-12-27 18:06](kept/2026-12/2026-12-27_1806_release-first-set) | release: first set | [first](kept/2026-12/2026-12-27_1806_release-first-set/2026-12-27_1806_home.png) | [first](kept/2026-12/2026-12-27_1806_release-first-set/2026-12-27_1806_pricing.png) | [first](kept/2026-12/2026-12-27_1806_release-first-set/2026-12-27_1806_terms.png) | [first](kept/2026-12/2026-12-27_1806_release-first-set/2026-12-27_1806_refunds.png) | [first](kept/2026-12/2026-12-27_1806_release-first-set/2026-12-27_1806_status.png) | [first](kept/2026-12/2026-12-27_1806_release-first-set/2026-12-27_1806_help.png) |

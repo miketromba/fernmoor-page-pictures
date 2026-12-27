@@ -1,0 +1,27 @@
+Fernmoor Rota
+Home
+Prices
+Help
+Status
+Rotas your whole café can read
+
+Write the week once. Everyone sees their shifts on their phone, swaps them with each other, and you say yes or no.
+
+See the prices
+
+Harbour Street, week 1
+	Mon	Tue	Wed	Thu	Fri	Sat
+Counter	Ines 7–15	Tom 7–15	Ines 7–15	Tom 7–15	Ines 7–15	Priya 8–16
+Kitchen	Priya 6–14	Priya 6–14	Joel 6–14	Joel 6–14	Priya 6–14	Joel 7–15
+Close	Tom 13–19	Joel 13–19	Tom 13–19	Ines 13–19	Joel 13–19	Tom 13–19
+A swap takes two taps
+
+One person offers a shift, another takes it, and it waits for your yes. The rota on the wall and the one on the phone are always the same.
+
+Hours add up by themselves
+
+At the end of the week you get one list of hours for each person, ready for whoever does your pay.
+
+TermsRefunds
+
+Fernmoor Rota is a made-up firm. This site is for trying out tools that keep web pages.

@@ -1,0 +1,156 @@
+{
+  "site": "https://planted-production-9aa5026c.up.railway.app",
+  "kind": "daily",
+  "label": "",
+  "day": "2026-12-29",
+  "startedAt": "2026-12-29T14:00:00.065Z",
+  "madeBy": "https://github.com/miketromba/fernmoor-page-pictures/actions/runs/52533698059",
+  "browser": "Chromium 161.0.8219.4",
+  "width": 1280,
+  "pages": [
+    {
+      "name": "home",
+      "url": "https://planted-production-9aa5026c.up.railway.app/",
+      "ok": true,
+      "problems": [],
+      "notes": [],
+      "at": "2026-12-29T14:00:00.552Z",
+      "status": 200,
+      "siteClock": "Tue, 29 Dec 2026 14:00:00 GMT",
+      "endedAt": "https://planted-production-9aa5026c.up.railway.app/",
+      "title": "Rotas your café can read | Fernmoor Rota",
+      "tries": [
+        {
+          "at": "2026-12-29T14:00:00.552Z",
+          "problems": []
+        }
+      ],
+      "files": {
+        "picture": "2026-12-29_1400_home.png",
+        "text": "2026-12-29_1400_home.txt",
+        "html": "2026-12-29_1400_home.html"
+      },
+      "pageOnlySha256": "1c7cdaef9c196d522cb8529a06abdf8401fe89b6ded97fc966d5c655531220d4"
+    },
+    {
+      "name": "pricing",
+      "url": "https://planted-production-9aa5026c.up.railway.app/pricing",
+      "ok": true,
+      "problems": [],
+      "notes": [],
+      "at": "2026-12-29T14:00:04.677Z",
+      "status": 200,
+      "siteClock": "Tue, 29 Dec 2026 14:00:04 GMT",
+      "endedAt": "https://planted-production-9aa5026c.up.railway.app/pricing",
+      "title": "Prices | Fernmoor Rota",
+      "tries": [
+        {
+          "at": "2026-12-29T14:00:04.677Z",
+          "problems": []
+        }
+      ],
+      "files": {
+        "picture": "2026-12-29_1400_pricing.png",
+        "text": "2026-12-29_1400_pricing.txt",
+        "html": "2026-12-29_1400_pricing.html"
+      },
+      "pageOnlySha256": "f18aeb358a390db511534e574bbb1d42bfe5d1b792d439efeecf8ebe1bf4be29"
+    },
+    {
+      "name": "terms",
+      "url": "https://planted-production-9aa5026c.up.railway.app/terms",
+      "ok": true,
+      "problems": [],
+      "notes": [],
+      "at": "2026-12-29T14:00:08.763Z",
+      "status": 200,
+      "siteClock": "Tue, 29 Dec 2026 14:00:08 GMT",
+      "endedAt": "https://planted-production-9aa5026c.up.railway.app/terms",
+      "title": "Terms | Fernmoor Rota",
+      "tries": [
+        {
+          "at": "2026-12-29T14:00:08.763Z",
+          "problems": []
+        }
+      ],
+      "files": {
+        "picture": "2026-12-29_1400_terms.png",
+        "text": "2026-12-29_1400_terms.txt",
+        "html": "2026-12-29_1400_terms.html"
+      },
+      "pageOnlySha256": "c147e1f7c5e3b077eb76b7174544015104c9744992ada7d7a0bd2bbf83eab89d"
+    },
+    {
+      "name": "refunds",
+      "url": "https://planted-production-9aa5026c.up.railway.app/refunds",
+      "ok": true,
+      "problems": [],
+      "notes": [],
+      "at": "2026-12-29T14:00:12.861Z",
+      "status": 200,
+      "siteClock": "Tue, 29 Dec 2026 14:00:12 GMT",
+      "endedAt": "https://planted-production-9aa5026c.up.railway.app/refunds",
+      "title": "Refunds | Fernmoor Rota",
+      "tries": [
+        {
+          "at": "2026-12-29T14:00:12.861Z",
+          "problems": []
+        }
+      ],
+      "files": {
+        "picture": "2026-12-29_1400_refunds.png",
+        "text": "2026-12-29_1400_refunds.txt",
+        "html": "2026-12-29_1400_refunds.html"
+      },
+      "pageOnlySha256": "6a04d07de6e55ffc6669c182623169f964b64e68e826cf4e004589d116a4d052"
+    },
+    {
+      "name": "status",
+      "url": "https://planted-production-9aa5026c.up.railway.app/status",
+      "ok": true,
+      "problems": [],
+      "notes": [],
+      "at": "2026-12-29T14:00:16.906Z",
+      "status": 200,
+      "siteClock": "Tue, 29 Dec 2026 14:00:16 GMT",
+      "endedAt": "https://planted-production-9aa5026c.up.railway.app/status",
+      "title": "Status | Fernmoor Rota",
+      "tries": [
+        {
+          "at": "2026-12-29T14:00:16.906Z",
+          "problems": []
+        }
+      ],
+      "files": {
+        "picture": "2026-12-29_1400_status.png",
+        "text": "2026-12-29_1400_status.txt",
+        "html": "2026-12-29_1400_status.html"
+      },
+      "pageOnlySha256": "a868b66dc87a8bacc06df2317a8c836556709bb7ed348d249119289b9b4c14b3"
+    },
+    {
+      "name": "help",
+      "url": "https://planted-production-9aa5026c.up.railway.app/help",
+      "ok": true,
+      "problems": [],
+      "notes": [],
+      "at": "2026-12-29T14:00:20.988Z",
+      "status": 200,
+      "siteClock": "Tue, 29 Dec 2026 14:00:20 GMT",
+      "endedAt": "https://planted-production-9aa5026c.up.railway.app/help",
+      "title": "Help | Fernmoor Rota",
+      "tries": [
+        {
+          "at": "2026-12-29T14:00:20.988Z",
+          "problems": []
+        }
+      ],
+      "files": {
+        "picture": "2026-12-29_1400_help.png",
+        "text": "2026-12-29_1400_help.txt",
+        "html": "2026-12-29_1400_help.html"
+      },
+      "pageOnlySha256": "2c1b234bdcd927ab4afb94b17fa350cabb82f30092bf69e6272f64af26e5c057"
+    }
+  ]
+}

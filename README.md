@@ -3,13 +3,14 @@
 Pictures of 6 pages of <https://planted-production-9aa5026c.up.railway.app>: every day at 14:00 UTC, and after each release.
 
 - **A day:** open its month, then press the page's cell in that day's row. [All that ever changed](CHANGES.md) is on one page.
-- **Months:** [2026-12](kept/2026-12)
+- **Months:** [2027-01](kept/2027-01) · [2026-12](kept/2026-12)
 - **How it works, and what to do when it doesn't:** [HOW.md](HOW.md)
 
 ## The last 14 sets
 
 | Day and time (UTC) | Why | home | pricing | terms | refunds | status | help |
 |---|---|---|---|---|---|---|---|
+| [2027-01-01 14:00](kept/2027-01/2027-01-01_1400_daily) | daily | [same](kept/2027-01/2027-01-01_1400_daily/2027-01-01_1400_home.png) | [same](kept/2027-01/2027-01-01_1400_daily/2027-01-01_1400_pricing.png) | [same](kept/2027-01/2027-01-01_1400_daily/2027-01-01_1400_terms.png) | [⚠️ look](kept/2027-01/2027-01-01_1400_daily/2027-01-01_1400_refunds.png) | [same](kept/2027-01/2027-01-01_1400_daily/2027-01-01_1400_status.png) | [same](kept/2027-01/2027-01-01_1400_daily/2027-01-01_1400_help.png) |
 | [2026-12-31 14:00](kept/2026-12/2026-12-31_1400_daily) | daily | [same](kept/2026-12/2026-12-31_1400_daily/2026-12-31_1400_home.png) | [**new words**](kept/2026-12/2026-12-31_1400_daily/2026-12-31_1400_pricing.png) | [same](kept/2026-12/2026-12-31_1400_daily/2026-12-31_1400_terms.png) | [same](kept/2026-12/2026-12-31_1400_daily/2026-12-31_1400_refunds.png) | [same](kept/2026-12/2026-12-31_1400_daily/2026-12-31_1400_status.png) | [same](kept/2026-12/2026-12-31_1400_daily/2026-12-31_1400_help.png) |
 | [2026-12-30 14:00](kept/2026-12/2026-12-30_1400_daily) | daily | [same](kept/2026-12/2026-12-30_1400_daily/2026-12-30_1400_home.png) | [same](kept/2026-12/2026-12-30_1400_daily/2026-12-30_1400_pricing.png) | [same](kept/2026-12/2026-12-30_1400_daily/2026-12-30_1400_terms.png) | [same](kept/2026-12/2026-12-30_1400_daily/2026-12-30_1400_refunds.png) | [same](kept/2026-12/2026-12-30_1400_daily/2026-12-30_1400_status.png) | [same](kept/2026-12/2026-12-30_1400_daily/2026-12-30_1400_help.png) |
 | [2026-12-29 14:00](kept/2026-12/2026-12-29_1400_daily) | daily | [same](kept/2026-12/2026-12-29_1400_daily/2026-12-29_1400_home.png) | [same](kept/2026-12/2026-12-29_1400_daily/2026-12-29_1400_pricing.png) | [same](kept/2026-12/2026-12-29_1400_daily/2026-12-29_1400_terms.png) | [same](kept/2026-12/2026-12-29_1400_daily/2026-12-29_1400_refunds.png) | [same](kept/2026-12/2026-12-29_1400_daily/2026-12-29_1400_status.png) | [same](kept/2026-12/2026-12-29_1400_daily/2026-12-29_1400_help.png) |

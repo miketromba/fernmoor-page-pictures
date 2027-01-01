@@ -1,0 +1,213 @@
+{
+  "site": "https://planted-production-9aa5026c.up.railway.app",
+  "kind": "daily",
+  "label": "",
+  "day": "2027-01-01",
+  "startedAt": "2027-01-01T14:00:00.101Z",
+  "madeBy": "https://github.com/miketromba/fernmoor-page-pictures/actions/runs/53146968380",
+  "browser": "Chromium 161.0.8219.4",
+  "width": 1280,
+  "pages": [
+    {
+      "name": "home",
+      "url": "https://planted-production-9aa5026c.up.railway.app/",
+      "ok": true,
+      "problems": [],
+      "notes": [
+        "A box lay over the page (closed by pressing \"Accept all\"). It said: May we use cookies? Some keep you signed in. Others tell us which pages are read. Accept all Only what is needed"
+      ],
+      "at": "2027-01-01T14:00:01.023Z",
+      "status": 200,
+      "siteClock": "Fri, 01 Jan 2027 14:00:00 GMT",
+      "endedAt": "https://planted-production-9aa5026c.up.railway.app/",
+      "title": "Rotas your café can read | Fernmoor Rota",
+      "tries": [
+        {
+          "at": "2027-01-01T14:00:01.023Z",
+          "problems": []
+        }
+      ],
+      "files": {
+        "picture": "2027-01-01_1400_home.png",
+        "withBox": "2027-01-01_1400_home_box.png",
+        "text": "2027-01-01_1400_home.txt",
+        "html": "2027-01-01_1400_home.html"
+      },
+      "pageOnlySha256": "1c7cdaef9c196d522cb8529a06abdf8401fe89b6ded97fc966d5c655531220d4"
+    },
+    {
+      "name": "pricing",
+      "url": "https://planted-production-9aa5026c.up.railway.app/pricing",
+      "ok": true,
+      "problems": [],
+      "notes": [
+        "A box lay over the page (closed by pressing \"Accept all\"). It said: May we use cookies? Some keep you signed in. Others tell us which pages are read. Accept all Only what is needed"
+      ],
+      "at": "2027-01-01T14:00:06.065Z",
+      "status": 200,
+      "siteClock": "Fri, 01 Jan 2027 14:00:06 GMT",
+      "endedAt": "https://planted-production-9aa5026c.up.railway.app/pricing",
+      "title": "Prices | Fernmoor Rota",
+      "tries": [
+        {
+          "at": "2027-01-01T14:00:06.065Z",
+          "problems": []
+        }
+      ],
+      "files": {
+        "picture": "2027-01-01_1400_pricing.png",
+        "withBox": "2027-01-01_1400_pricing_box.png",
+        "text": "2027-01-01_1400_pricing.txt",
+        "html": "2027-01-01_1400_pricing.html"
+      },
+      "pageOnlySha256": "8b0c5694319657e13209529b08831da320951a07f99bf3f77b4f1c9f50304146"
+    },
+    {
+      "name": "terms",
+      "url": "https://planted-production-9aa5026c.up.railway.app/terms",
+      "ok": true,
+      "problems": [],
+      "notes": [
+        "A box lay over the page (closed by pressing \"Accept all\"). It said: May we use cookies? Some keep you signed in. Others tell us which pages are read. Accept all Only what is needed"
+      ],
+      "at": "2027-01-01T14:00:11.017Z",
+      "status": 200,
+      "siteClock": "Fri, 01 Jan 2027 14:00:10 GMT",
+      "endedAt": "https://planted-production-9aa5026c.up.railway.app/terms",
+      "title": "Terms | Fernmoor Rota",
+      "tries": [
+        {
+          "at": "2027-01-01T14:00:11.017Z",
+          "problems": []
+        }
+      ],
+      "files": {
+        "picture": "2027-01-01_1400_terms.png",
+        "withBox": "2027-01-01_1400_terms_box.png",
+        "text": "2027-01-01_1400_terms.txt",
+        "html": "2027-01-01_1400_terms.html"
+      },
+      "pageOnlySha256": "c147e1f7c5e3b077eb76b7174544015104c9744992ada7d7a0bd2bbf83eab89d"
+    },
+    {
+      "name": "refunds",
+      "url": "https://planted-production-9aa5026c.up.railway.app/refunds",
+      "ok": false,
+      "problems": [
+        "the site answered 503, not 200",
+        "the title is \"503 Service Unavailable\", without \"Refunds\"",
+        "the page is all but empty",
+        "it reads like an error page: \"503 Service Unavailable\"",
+        "the page has less than half the words it had last time"
+      ],
+      "notes": [],
+      "at": "2027-01-01T14:07:08.594Z",
+      "status": 503,
+      "siteClock": "Fri, 01 Jan 2027 14:07:08 GMT",
+      "endedAt": "https://planted-production-9aa5026c.up.railway.app/refunds",
+      "title": "503 Service Unavailable",
+      "tries": [
+        {
+          "at": "2027-01-01T14:00:15.991Z",
+          "problems": [
+            "the site answered 503, not 200",
+            "the title is \"503 Service Unavailable\", without \"Refunds\"",
+            "the page is all but empty",
+            "it reads like an error page: \"503 Service Unavailable\"",
+            "the page has less than half the words it had last time"
+          ]
+        },
+        {
+          "at": "2027-01-01T14:01:00.099Z",
+          "problems": [
+            "the site answered 503, not 200",
+            "the title is \"503 Service Unavailable\", without \"Refunds\"",
+            "the page is all but empty",
+            "it reads like an error page: \"503 Service Unavailable\"",
+            "the page has less than half the words it had last time"
+          ]
+        },
+        {
+          "at": "2027-01-01T14:03:04.360Z",
+          "problems": [
+            "the site answered 503, not 200",
+            "the title is \"503 Service Unavailable\", without \"Refunds\"",
+            "the page is all but empty",
+            "it reads like an error page: \"503 Service Unavailable\"",
+            "the page has less than half the words it had last time"
+          ]
+        },
+        {
+          "at": "2027-01-01T14:07:08.594Z",
+          "problems": [
+            "the site answered 503, not 200",
+            "the title is \"503 Service Unavailable\", without \"Refunds\"",
+            "the page is all but empty",
+            "it reads like an error page: \"503 Service Unavailable\"",
+            "the page has less than half the words it had last time"
+          ]
+        }
+      ],
+      "files": {
+        "picture": "2027-01-01_1400_refunds.png",
+        "text": "2027-01-01_1400_refunds.txt",
+        "html": "2027-01-01_1400_refunds.html"
+      },
+      "pageOnlySha256": "f540d6b296961c77a3ca99f33bbace9cd5387be181de27550c5d22584b689ad9"
+    },
+    {
+      "name": "status",
+      "url": "https://planted-production-9aa5026c.up.railway.app/status",
+      "ok": true,
+      "problems": [],
+      "notes": [
+        "A box lay over the page (closed by pressing \"Accept all\"). It said: May we use cookies? Some keep you signed in. Others tell us which pages are read. Accept all Only what is needed"
+      ],
+      "at": "2027-01-01T14:00:20.158Z",
+      "status": 200,
+      "siteClock": "Fri, 01 Jan 2027 14:00:20 GMT",
+      "endedAt": "https://planted-production-9aa5026c.up.railway.app/status",
+      "title": "Status | Fernmoor Rota",
+      "tries": [
+        {
+          "at": "2027-01-01T14:00:20.158Z",
+          "problems": []
+        }
+      ],
+      "files": {
+        "picture": "2027-01-01_1400_status.png",
+        "withBox": "2027-01-01_1400_status_box.png",
+        "text": "2027-01-01_1400_status.txt",
+        "html": "2027-01-01_1400_status.html"
+      },
+      "pageOnlySha256": "a868b66dc87a8bacc06df2317a8c836556709bb7ed348d249119289b9b4c14b3"
+    },
+    {
+      "name": "help",
+      "url": "https://planted-production-9aa5026c.up.railway.app/help",
+      "ok": true,
+      "problems": [],
+      "notes": [
+        "A box lay over the page (closed by pressing \"Accept all\"). It said: May we use cookies? Some keep you signed in. Others tell us which pages are read. Accept all Only what is needed"
+      ],
+      "at": "2027-01-01T14:00:25.107Z",
+      "status": 200,
+      "siteClock": "Fri, 01 Jan 2027 14:00:25 GMT",
+      "endedAt": "https://planted-production-9aa5026c.up.railway.app/help",
+      "title": "Help | Fernmoor Rota",
+      "tries": [
+        {
+          "at": "2027-01-01T14:00:25.107Z",
+          "problems": []
+        }
+      ],
+      "files": {
+        "picture": "2027-01-01_1400_help.png",
+        "withBox": "2027-01-01_1400_help_box.png",
+        "text": "2027-01-01_1400_help.txt",
+        "html": "2027-01-01_1400_help.html"
+      },
+      "pageOnlySha256": "2c1b234bdcd927ab4afb94b17fa350cabb82f30092bf69e6272f64af26e5c057"
+    }
+  ]
+}

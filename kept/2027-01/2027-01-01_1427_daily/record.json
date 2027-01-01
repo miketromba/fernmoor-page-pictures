@@ -1,0 +1,78 @@
+{
+  "site": "https://planted-production-9aa5026c.up.railway.app",
+  "kind": "daily",
+  "label": "",
+  "day": "2027-01-01",
+  "startedAt": "2027-01-01T14:27:37.407Z",
+  "madeBy": "https://github.com/miketromba/fernmoor-page-pictures/actions/runs/53151707438",
+  "browser": "Chromium 161.0.8219.4",
+  "width": 1280,
+  "pages": [
+    {
+      "name": "refunds",
+      "url": "https://planted-production-9aa5026c.up.railway.app/refunds",
+      "ok": false,
+      "problems": [
+        "the site answered 503, not 200",
+        "the title is \"503 Service Unavailable\", without \"Refunds\"",
+        "the page is all but empty",
+        "it reads like an error page: \"503 Service Unavailable\"",
+        "the page has less than half the words it had last time"
+      ],
+      "notes": [],
+      "at": "2027-01-01T14:34:20.592Z",
+      "status": 503,
+      "siteClock": "Fri, 01 Jan 2027 14:34:20 GMT",
+      "endedAt": "https://planted-production-9aa5026c.up.railway.app/refunds",
+      "title": "503 Service Unavailable",
+      "tries": [
+        {
+          "at": "2027-01-01T14:27:37.952Z",
+          "problems": [
+            "the site answered 503, not 200",
+            "the title is \"503 Service Unavailable\", without \"Refunds\"",
+            "the page is all but empty",
+            "it reads like an error page: \"503 Service Unavailable\"",
+            "the page has less than half the words it had last time"
+          ]
+        },
+        {
+          "at": "2027-01-01T14:28:12.181Z",
+          "problems": [
+            "the site answered 503, not 200",
+            "the title is \"503 Service Unavailable\", without \"Refunds\"",
+            "the page is all but empty",
+            "it reads like an error page: \"503 Service Unavailable\"",
+            "the page has less than half the words it had last time"
+          ]
+        },
+        {
+          "at": "2027-01-01T14:30:16.392Z",
+          "problems": [
+            "the site answered 503, not 200",
+            "the title is \"503 Service Unavailable\", without \"Refunds\"",
+            "the page is all but empty",
+            "it reads like an error page: \"503 Service Unavailable\"",
+            "the page has less than half the words it had last time"
+          ]
+        },
+        {
+          "at": "2027-01-01T14:34:20.592Z",
+          "problems": [
+            "the site answered 503, not 200",
+            "the title is \"503 Service Unavailable\", without \"Refunds\"",
+            "the page is all but empty",
+            "it reads like an error page: \"503 Service Unavailable\"",
+            "the page has less than half the words it had last time"
+          ]
+        }
+      ],
+      "files": {
+        "picture": "2027-01-01_1427_refunds.png",
+        "text": "2027-01-01_1427_refunds.txt",
+        "html": "2027-01-01_1427_refunds.html"
+      },
+      "pageOnlySha256": "f540d6b296961c77a3ca99f33bbace9cd5387be181de27550c5d22584b689ad9"
+    }
+  ]
+}

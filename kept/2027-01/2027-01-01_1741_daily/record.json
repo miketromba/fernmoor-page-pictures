@@ -1,0 +1,39 @@
+{
+  "site": "https://planted-production-9aa5026c.up.railway.app",
+  "kind": "daily",
+  "label": "",
+  "day": "2027-01-01",
+  "startedAt": "2027-01-01T17:41:39.480Z",
+  "madeBy": "https://github.com/miketromba/fernmoor-page-pictures/actions/runs/53174880300",
+  "browser": "Chromium 161.0.8219.4",
+  "width": 1280,
+  "pages": [
+    {
+      "name": "refunds",
+      "url": "https://planted-production-9aa5026c.up.railway.app/refunds",
+      "ok": true,
+      "problems": [],
+      "notes": [
+        "A box lay over the page (closed by pressing \"Accept all\"). It said: May we use cookies? Some keep you signed in. Others tell us which pages are read. Accept all Only what is needed"
+      ],
+      "at": "2027-01-01T17:41:40.228Z",
+      "status": 200,
+      "siteClock": "Fri, 01 Jan 2027 17:41:40 GMT",
+      "endedAt": "https://planted-production-9aa5026c.up.railway.app/refunds",
+      "title": "Refunds | Fernmoor Rota",
+      "tries": [
+        {
+          "at": "2027-01-01T17:41:40.228Z",
+          "problems": []
+        }
+      ],
+      "files": {
+        "picture": "2027-01-01_1741_refunds.png",
+        "withBox": "2027-01-01_1741_refunds_box.png",
+        "text": "2027-01-01_1741_refunds.txt",
+        "html": "2027-01-01_1741_refunds.html"
+      },
+      "pageOnlySha256": "6a04d07de6e55ffc6669c182623169f964b64e68e826cf4e004589d116a4d052"
+    }
+  ]
+}

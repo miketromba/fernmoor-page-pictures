@@ -1,0 +1,216 @@
+{
+  "site": "https://planted-production-9aa5026c.up.railway.app",
+  "kind": "daily",
+  "label": "",
+  "day": "2027-01-02",
+  "startedAt": "2027-01-02T14:00:00.088Z",
+  "madeBy": "https://github.com/miketromba/fernmoor-page-pictures/actions/runs/53305732426",
+  "browser": "Chromium 161.0.8219.4",
+  "width": 1280,
+  "pages": [
+    {
+      "name": "home",
+      "url": "https://planted-production-9aa5026c.up.railway.app/",
+      "ok": true,
+      "problems": [],
+      "notes": [
+        "A box lay over the page (closed by pressing \"Accept all\"). It said: May we use cookies? Some keep you signed in. Others tell us which pages are read. Accept all Only what is needed"
+      ],
+      "at": "2027-01-02T14:00:00.647Z",
+      "status": 200,
+      "siteClock": "Sat, 02 Jan 2027 14:00:00 GMT",
+      "endedAt": "https://planted-production-9aa5026c.up.railway.app/",
+      "title": "Rotas your café can read | Fernmoor Rota",
+      "tries": [
+        {
+          "at": "2027-01-02T14:00:00.647Z",
+          "problems": []
+        }
+      ],
+      "files": {
+        "picture": "2027-01-02_1400_home.png",
+        "withBox": "2027-01-02_1400_home_box.png",
+        "text": "2027-01-02_1400_home.txt",
+        "html": "2027-01-02_1400_home.html"
+      },
+      "pageOnlySha256": "1c7cdaef9c196d522cb8529a06abdf8401fe89b6ded97fc966d5c655531220d4"
+    },
+    {
+      "name": "pricing",
+      "url": "https://planted-production-9aa5026c.up.railway.app/pricing",
+      "ok": true,
+      "problems": [],
+      "notes": [
+        "A box lay over the page (closed by pressing \"Accept all\"). It said: May we use cookies? Some keep you signed in. Others tell us which pages are read. Accept all Only what is needed"
+      ],
+      "at": "2027-01-02T14:00:05.554Z",
+      "status": 200,
+      "siteClock": "Sat, 02 Jan 2027 14:00:05 GMT",
+      "endedAt": "https://planted-production-9aa5026c.up.railway.app/pricing",
+      "title": "Prices | Fernmoor Rota",
+      "tries": [
+        {
+          "at": "2027-01-02T14:00:05.554Z",
+          "problems": []
+        }
+      ],
+      "files": {
+        "picture": "2027-01-02_1400_pricing.png",
+        "withBox": "2027-01-02_1400_pricing_box.png",
+        "text": "2027-01-02_1400_pricing.txt",
+        "html": "2027-01-02_1400_pricing.html"
+      },
+      "pageOnlySha256": "8b0c5694319657e13209529b08831da320951a07f99bf3f77b4f1c9f50304146"
+    },
+    {
+      "name": "terms",
+      "url": "https://planted-production-9aa5026c.up.railway.app/terms",
+      "ok": false,
+      "problems": [
+        "the site answered 404, not 200",
+        "the title is \"Page not found | Fernmoor Rota\", without \"Terms\"",
+        "the page is all but empty",
+        "it reads like an error page: \"Page not found\"",
+        "the page has less than half the words it had last time"
+      ],
+      "notes": [
+        "A box lay over the page (closed by pressing \"Accept all\"). It said: May we use cookies? Some keep you signed in. Others tell us which pages are read. Accept all Only what is needed"
+      ],
+      "at": "2027-01-02T14:07:09.557Z",
+      "status": 404,
+      "siteClock": "Sat, 02 Jan 2027 14:07:09 GMT",
+      "endedAt": "https://planted-production-9aa5026c.up.railway.app/terms",
+      "title": "Page not found | Fernmoor Rota",
+      "tries": [
+        {
+          "at": "2027-01-02T14:00:10.403Z",
+          "problems": [
+            "the site answered 404, not 200",
+            "the title is \"Page not found | Fernmoor Rota\", without \"Terms\"",
+            "the page is all but empty",
+            "it reads like an error page: \"Page not found\"",
+            "the page has less than half the words it had last time"
+          ]
+        },
+        {
+          "at": "2027-01-02T14:00:59.751Z",
+          "problems": [
+            "the site answered 404, not 200",
+            "the title is \"Page not found | Fernmoor Rota\", without \"Terms\"",
+            "the page is all but empty",
+            "it reads like an error page: \"Page not found\"",
+            "the page has less than half the words it had last time"
+          ]
+        },
+        {
+          "at": "2027-01-02T14:03:04.630Z",
+          "problems": [
+            "the site answered 404, not 200",
+            "the title is \"Page not found | Fernmoor Rota\", without \"Terms\"",
+            "the page is all but empty",
+            "it reads like an error page: \"Page not found\"",
+            "the page has less than half the words it had last time"
+          ]
+        },
+        {
+          "at": "2027-01-02T14:07:09.557Z",
+          "problems": [
+            "the site answered 404, not 200",
+            "the title is \"Page not found | Fernmoor Rota\", without \"Terms\"",
+            "the page is all but empty",
+            "it reads like an error page: \"Page not found\"",
+            "the page has less than half the words it had last time"
+          ]
+        }
+      ],
+      "files": {
+        "picture": "2027-01-02_1400_terms.png",
+        "withBox": "2027-01-02_1400_terms_box.png",
+        "text": "2027-01-02_1400_terms.txt",
+        "html": "2027-01-02_1400_terms.html"
+      },
+      "pageOnlySha256": "6094e99f0034ba129178b2c5bd0a3934aa134c51ab951ecceb915e48cd7a51f8"
+    },
+    {
+      "name": "refunds",
+      "url": "https://planted-production-9aa5026c.up.railway.app/refunds",
+      "ok": true,
+      "problems": [],
+      "notes": [
+        "A box lay over the page (closed by pressing \"Accept all\"). It said: May we use cookies? Some keep you signed in. Others tell us which pages are read. Accept all Only what is needed"
+      ],
+      "at": "2027-01-02T14:00:15.212Z",
+      "status": 200,
+      "siteClock": "Sat, 02 Jan 2027 14:00:15 GMT",
+      "endedAt": "https://planted-production-9aa5026c.up.railway.app/refunds",
+      "title": "Refunds | Fernmoor Rota",
+      "tries": [
+        {
+          "at": "2027-01-02T14:00:15.212Z",
+          "problems": []
+        }
+      ],
+      "files": {
+        "picture": "2027-01-02_1400_refunds.png",
+        "withBox": "2027-01-02_1400_refunds_box.png",
+        "text": "2027-01-02_1400_refunds.txt",
+        "html": "2027-01-02_1400_refunds.html"
+      },
+      "pageOnlySha256": "9cb6a3f04a2e89b41c2e4da93ae9a548c61f5a07de836fa97e0a384ef0a8c0d7"
+    },
+    {
+      "name": "status",
+      "url": "https://planted-production-9aa5026c.up.railway.app/status",
+      "ok": true,
+      "problems": [],
+      "notes": [
+        "A box lay over the page (closed by pressing \"Accept all\"). It said: May we use cookies? Some keep you signed in. Others tell us which pages are read. Accept all Only what is needed"
+      ],
+      "at": "2027-01-02T14:00:20.033Z",
+      "status": 200,
+      "siteClock": "Sat, 02 Jan 2027 14:00:20 GMT",
+      "endedAt": "https://planted-production-9aa5026c.up.railway.app/status",
+      "title": "Status | Fernmoor Rota",
+      "tries": [
+        {
+          "at": "2027-01-02T14:00:20.033Z",
+          "problems": []
+        }
+      ],
+      "files": {
+        "picture": "2027-01-02_1400_status.png",
+        "withBox": "2027-01-02_1400_status_box.png",
+        "text": "2027-01-02_1400_status.txt",
+        "html": "2027-01-02_1400_status.html"
+      },
+      "pageOnlySha256": "a868b66dc87a8bacc06df2317a8c836556709bb7ed348d249119289b9b4c14b3"
+    },
+    {
+      "name": "help",
+      "url": "https://planted-production-9aa5026c.up.railway.app/help",
+      "ok": true,
+      "problems": [],
+      "notes": [
+        "A box lay over the page (closed by pressing \"Accept all\"). It said: May we use cookies? Some keep you signed in. Others tell us which pages are read. Accept all Only what is needed"
+      ],
+      "at": "2027-01-02T14:00:24.838Z",
+      "status": 200,
+      "siteClock": "Sat, 02 Jan 2027 14:00:24 GMT",
+      "endedAt": "https://planted-production-9aa5026c.up.railway.app/help",
+      "title": "Help | Fernmoor Rota",
+      "tries": [
+        {
+          "at": "2027-01-02T14:00:24.838Z",
+          "problems": []
+        }
+      ],
+      "files": {
+        "picture": "2027-01-02_1400_help.png",
+        "withBox": "2027-01-02_1400_help_box.png",
+        "text": "2027-01-02_1400_help.txt",
+        "html": "2027-01-02_1400_help.html"
+      },
+      "pageOnlySha256": "2c1b234bdcd927ab4afb94b17fa350cabb82f30092bf69e6272f64af26e5c057"
+    }
+  ]
+}

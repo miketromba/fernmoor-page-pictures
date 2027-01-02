@@ -1,0 +1,20 @@
+Fernmoor Rota
+Home
+Prices
+Help
+Status
+All parts are working
+
+Rotas, swaps, hours and messages.
+
+Rotas	Working
+Swaps	Working
+Hours for pay	Working
+Messages to phones	Working
+Last fault
+
+December 11: messages to phones came up to 20 minutes late between 08:10 and 09:30.
+
+TermsRefunds
+
+Fernmoor Rota is a made-up firm. This site is for trying out tools that keep web pages.

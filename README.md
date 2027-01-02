@@ -10,6 +10,7 @@ Pictures of 6 pages of <https://planted-production-9aa5026c.up.railway.app>: eve
 
 | Day and time (UTC) | Why | home | pricing | terms | refunds | status | help |
 |---|---|---|---|---|---|---|---|
+| [2027-01-02 17:40](kept/2027-01/2027-01-02_1740_daily) | daily |  |  | [⚠️ look](kept/2027-01/2027-01-02_1740_daily/2027-01-02_1740_terms.png) |  |  |  |
 | [2027-01-02 15:14](kept/2027-01/2027-01-02_1514_daily) | daily |  |  | [⚠️ look](kept/2027-01/2027-01-02_1514_daily/2027-01-02_1514_terms.png) |  |  |  |
 | [2027-01-02 14:27](kept/2027-01/2027-01-02_1427_daily) | daily |  |  | [⚠️ look](kept/2027-01/2027-01-02_1427_daily/2027-01-02_1427_terms.png) |  |  |  |
 | [2027-01-02 14:00](kept/2027-01/2027-01-02_1400_daily) | daily | [same](kept/2027-01/2027-01-02_1400_daily/2027-01-02_1400_home.png) | [same](kept/2027-01/2027-01-02_1400_daily/2027-01-02_1400_pricing.png) | [⚠️ look](kept/2027-01/2027-01-02_1400_daily/2027-01-02_1400_terms.png) | [**new words**](kept/2027-01/2027-01-02_1400_daily/2027-01-02_1400_refunds.png) | [same](kept/2027-01/2027-01-02_1400_daily/2027-01-02_1400_status.png) | [same](kept/2027-01/2027-01-02_1400_daily/2027-01-02_1400_help.png) |
